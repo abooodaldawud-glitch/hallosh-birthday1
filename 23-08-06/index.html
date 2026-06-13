@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday HALLOSH</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LOADING -->
+<div id="loading-screen">
+  <div class="loader-card">
+    <h2>Preparing your surprise...</h2>
+    <div class="loading-bar">
+      <div class="loading-progress"></div>
+    </div>
+  </div>
+</div>
+
+<!-- HEARTS -->
+<div class="hearts-container"></div>
+
+<!-- PROGRESS -->
+<div id="progress-container">
+  <div id="progress-bar"></div>
+</div>
+
+<!-- LOGIN -->
+<section class="page" id="login-page">
+  <div class="glass-card">
+    <h1>A Little Surprise Made For You</h1>
+
+    <input type="password" id="password" placeholder="Secret Code">
+    <button onclick="checkPassword()">Enter</button>
+
+    <p id="error-message"></p>
+  </div>
+</section>
+
+<!-- WELCOME -->
+<section class="page" id="welcome-page">
+  <div class="glass-card">
+    <h1>Happy Birthday HALLOSH</h1>
+    <p>23 August 2006</p>
+
+    <div class="counter-box">
+      <h3>Days Until Birthday</h3>
+      <div id="birthday-counter"></div>
+    </div>
+
+    <button onclick="nextPage('question1-page')">Continue</button>
+  </div>
+</section>
+
+<!-- Q1 -->
+<section class="page" id="question1-page">
+  <div class="glass-card">
+    <h2>When will you admit you like me?</h2>
+
+    <div class="answers">
+      <button onclick="nextPage('songs-page')">Soon my love</button>
+      <button onclick="nextPage('songs-page')">Very soon my love</button>
+      <button onclick="nextPage('songs-page')">Soon obviously</button>
+      <button onclick="nextPage('songs-page')">Soon my favorite person</button>
+    </div>
+  </div>
+</section>
+
+<!-- SONGS -->
+<section class="page" id="songs-page">
+  <div class="glass-card">
+    <h2>Songs For You</h2>
+
+    <a target="_blank" href="https://youtube.com">Song 1</a>
+    <a target="_blank" href="https://youtube.com">Song 2</a>
+
+    <button onclick="nextPage('question2-page')">Continue</button>
+  </div>
+</section>
+
+<!-- Q2 -->
+<section class="page" id="question2-page">
+  <div class="glass-card">
+    <h2>Who is the prettiest girl?</h2>
+
+    <div class="answers">
+      <button onclick="nextPage('gifts-page')">Me</button>
+      <button onclick="nextPage('gifts-page')">Me</button>
+      <button onclick="nextPage('gifts-page')">Me</button>
+      <button onclick="nextPage('gifts-page')">Me</button>
+    </div>
+  </div>
+</section>
+
+<!-- GIFTS -->
+<section class="page" id="gifts-page">
+  <div class="glass-card">
+    <h2>Gifts</h2>
+
+    <img src="https://picsum.photos/300/200">
+    <img src="https://picsum.photos/300/201">
+    <img src="https://picsum.photos/300/202">
+    <img src="https://picsum.photos/300/203">
+    <img src="https://picsum.photos/300/204">
+
+    <button onclick="nextPage('question3-page')">Continue</button>
+  </div>
+</section>
+
+<!-- Q3 -->
+<section class="page" id="question3-page">
+  <div class="glass-card">
+    <h2>How much do I love you?</h2>
+
+    <div class="answers">
+      <button onclick="nextPage('letter-page')">More than words</button>
+      <button onclick="nextPage('letter-page')">More than yesterday</button>
+      <button onclick="nextPage('letter-page')">More than I can say</button>
+      <button onclick="nextPage('letter-page')">More than ever</button>
+    </div>
+  </div>
+</section>
+
+<!-- LETTER -->
+<section class="page" id="letter-page">
+  <div class="glass-card">
+    <h2>A Letter</h2>
+
+    <button onclick="openLetter()">Open Letter</button>
+
+    <div id="letter-content">
+      <p>Happy Birthday HALLOSH ❤️</p>
+      <p>You mean a lot to me...</p>
+    </div>
+
+    <button onclick="nextPage('video-page')">Continue</button>
+  </div>
+</section>
+
+<!-- VIDEO -->
+<section class="page" id="video-page">
+  <div class="glass-card">
+    <h2>One Last Thing</h2>
+
+    <iframe width="100%" height="300"
+      src="https://www.youtube.com/embed/dQw4w9WgXcQ">
+    </iframe>
+
+    <button onclick="showEnding()">Finish</button>
+
+    <div id="final-message">
+      <h2>Happy Birthday HALLOSH 💙</h2>
+    </div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
